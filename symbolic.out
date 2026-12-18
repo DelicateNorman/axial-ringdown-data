@@ -1,0 +1,9 @@
+Z / s^m: -8*m*s**5*(3*m*s - 2*m + 15*s - 12)/((m + 3)*(m + 6))
+Z / s^m: -s**4*(m + 2)*(2*s - 1)*(2*m*s - m + 8*s - 3)/4
+[[2*m*(m**2 + 8*m + 13)/(3*(m + 3)*(m + 6)), m*(2*m**3 + 15*m**2 + 19*m - 9)/(27*(m + 3)*(m + 6))], [(m + 1)*(m + 2)*(m + 4)/72, (m - 1)*(m + 1)*(m + 2)*(m + 6)/2592]]
+det -m*(m + 1)*(m + 2)**2*(m**3 + 9*m**2 + 19*m + 1)/(1296*(m + 3)*(m + 6))
+both coefficients and the peak value at zero leading shift passed
+degree 4 background 3*u**2/2 magnetic 144*u**2 even/odd leading ratio 1
+degree 8 background 108*u**6 magnetic 10368*u**6 even/odd leading ratio 3
+degree 12 background 5832*u**10 magnetic 559872*u**10 even/odd leading ratio 5
+degree 16 background 279936*u**14 magnetic 26873856*u**14 even/odd leading ratio 7

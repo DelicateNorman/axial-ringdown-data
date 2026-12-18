@@ -1,0 +1,11 @@
+Dolan-Ottewill coefficients through g^7 matched
+1000003 Riccati matrix 13 13
+1000003 moment matrix 13 13
+1000003 169 entries matched
+1000003 4 nonzero prefix determinants; 4 direct det/rank checks; last 109814
+rejected 6 bad prefix certificates
+1369 rational oscillator entries agreed after reduction; 14 missing kinetic terms caught
+degree 3 rank 0 of 1
+degree 4 rank 2 of 3
+degree 5 rank 5 of 5
+exact ranks checked to 16
